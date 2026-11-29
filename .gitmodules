@@ -7,7 +7,7 @@
 	url = https://github.com/hugomachadorodrigues/geoversa
 [submodule "soilFlux"]
 	path = soilFlux
-	url = https://github.com/cran/soilFlux
+	url = https://github.com/hugomachadorodrigues/soilflux
 [submodule "soilKey"]
 	path = soilKey
 	url = https://github.com/hugomachadorodrigues/soilkey
