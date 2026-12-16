@@ -1,16 +1,10 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/hugomachadorodrigues/hugomachadorodrigues.r-universe.dev
 	branch = HEAD
-[submodule "GeoVersa"]
-	path = GeoVersa
-	url = https://github.com/hugomachadorodrigues/geoversa
-[submodule "soilFlux"]
-	path = soilFlux
-	url = https://github.com/hugomachadorodrigues/soilflux
+[submodule "PedoGen"]
+	path = PedoGen
+	url = https://github.com/HugoMachadoRodrigues/PedoGen
 [submodule "soilKey"]
 	path = soilKey
-	url = https://github.com/hugomachadorodrigues/soilkey
-[submodule "soilVAE"]
-	path = soilVAE
-	url = https://github.com/hugomachadorodrigues/soilvae
+	url = https://github.com/HugoMachadoRodrigues/soilKey
