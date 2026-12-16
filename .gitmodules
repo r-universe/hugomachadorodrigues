@@ -13,4 +13,4 @@
 	url = https://github.com/hugomachadorodrigues/soilkey
 [submodule "soilVAE"]
 	path = soilVAE
-	url = https://github.com/cran/soilVAE
+	url = https://github.com/hugomachadorodrigues/soilvae
